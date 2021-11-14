@@ -1,4 +1,6 @@
-Hash collision probability: https://preshing.com/20110504/hash-collision-probabilities/
+Hash collision probability:
+- https://preshing.com/20110504/hash-collision-probabilities/
+- https://stats.stackexchange.com/questions/32984/how-to-calculate-with-tiny-probabilities-and-large-samples
 
 For 64 bits:
 
